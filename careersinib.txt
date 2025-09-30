@@ -1,0 +1,26 @@
+<body>
+  <header>
+    <h1 id="site-title">Investment Banking Insights</h1>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="mergers.html">Mergers & Acquisitions</a></li>
+        <li><a href="ipo.html">IPOs</a></li>
+        <li><a href="careers.html">Careers</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Careers in Investment Banking</h2>
+      <p>Investment banking careers are a highly competetitive and very fast-paced. Common roles include analysts which are those that are first starting at the firm. Associates which are individuals that have worked at a firm for roughly 3-5 years. Managing directors usually work at firm for 8 years. Most investment banker will start with have some form of background in Finance or Ecenomics.</p>
+      <img src="office.jpg" width="400" height="auto"
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Investment Banking Insights</p>
+  </footer>
+</body>
+</html>
